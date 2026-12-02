@@ -3012,5 +3012,49 @@
     "word_count": 2810,
     "hero_image": "images/articles/spring-entryway-ideas/hero.jpg",
     "status": "done"
+  },
+  "baby-closet-organization-ideas": {
+    "new_slug": "baby-closet-organization-ideas",
+    "title": "28 Baby Closet Organization Ideas Sorted by Size, Not by Season",
+    "dek": "From double rods and size dividers to drawer grids and over-the-door pockets, 28 baby closet ideas with the heights, habits and safety checks that survive every growth spurt.",
+    "category": "Nursery",
+    "date": "2026-12-02",
+    "minutes": 10,
+    "word_count": 2911,
+    "hero_image": "images/articles/baby-closet-organization-ideas/hero.jpg",
+    "status": "done"
+  },
+  "baby-girl-nursery-wardrobe-ideas": {
+    "new_slug": "baby-girl-nursery-wardrobe-ideas",
+    "title": "41 Baby Girl Nursery Wardrobe Ideas Anchored, Sorted and Sized to Last",
+    "dek": "From painted armoires and cane wardrobes to built-in closets and dresser combos, 41 baby girl nursery wardrobe ideas with the anchoring, hardware and sorting rules that keep storage safe and usable.",
+    "category": "Nursery",
+    "date": "2026-12-02",
+    "minutes": 14,
+    "word_count": 4295,
+    "hero_image": "images/articles/baby-girl-nursery-wardrobe-ideas/hero.jpg",
+    "status": "done"
+  },
+  "baby-girl-nursery-ideas": {
+    "new_slug": "baby-girl-nursery-ideas",
+    "title": "37 Baby Girl Nursery Ideas That Look Soft and Stay Safe at 3 A.M.",
+    "dek": "From pink florals and storybook murals to boho arches and starry canopies, 37 baby girl nursery ideas with the anchoring, lighting and crib-zone rules that keep a pretty room safe.",
+    "category": "Nursery",
+    "date": "2026-12-02",
+    "minutes": 12,
+    "word_count": 3834,
+    "hero_image": "images/articles/baby-girl-nursery-ideas/hero.jpg",
+    "status": "done"
+  },
+  "bathroom-tray-decor-ideas": {
+    "new_slug": "bathroom-tray-decor-ideas",
+    "title": "36 Bathroom Tray Decor Ideas Sized to the Job and Edited Weekly",
+    "dek": "From soap and lotion trays to marble, candle and vintage vanity styles, 36 bathroom tray ideas with the sizes, finishes and weekly habits that keep a counter useful through steam and splashes.",
+    "category": "Bathroom",
+    "date": "2026-12-02",
+    "minutes": 11,
+    "word_count": 3419,
+    "hero_image": "images/articles/bathroom-tray-decor-ideas/hero.jpg",
+    "status": "done"
   }
 }

@@ -3056,5 +3056,115 @@
     "word_count": 3419,
     "hero_image": "images/articles/bathroom-tray-decor-ideas/hero.jpg",
     "status": "done"
+  },
+  "boho-spring-home-decor-ideas": {
+    "new_slug": "boho-spring-home-decor-ideas",
+    "title": "32 Boho Spring Home Decor Ideas That Breathe Instead of Pile Up",
+    "dek": "Pale layers, living plants and weaves with room around them, plus the hanging and watering habits that keep it all up.",
+    "category": "Seasonal",
+    "date": "2026-12-08",
+    "minutes": 10,
+    "word_count": 2494,
+    "hero_image": "images/articles/boho-spring-home-decor-ideas/hero.jpg",
+    "status": "done"
+  },
+  "spring-dining-room-decor-ideas": {
+    "new_slug": "spring-dining-room-decor-ideas",
+    "title": "30 Spring Dining Room Decor Ideas That Still Leave Space for the Food",
+    "dek": "Low flowers, lighter linens and better-hung lights, so the table looks like spring and still works for dinner.",
+    "category": "Dining Room",
+    "date": "2026-12-08",
+    "minutes": 8,
+    "word_count": 2057,
+    "hero_image": "images/articles/spring-dining-room-decor-ideas/hero.jpg",
+    "status": "done"
+  },
+  "spring-porch-swing-decor-ideas": {
+    "new_slug": "spring-porch-swing-decor-ideas",
+    "title": "30 Spring Porch Swing Decor Ideas That Hang Safely and Sit Comfortably",
+    "dek": "Cushions, flowers and evening light for a porch swing, with the hardware and weather checks that matter first.",
+    "category": "Outdoor",
+    "date": "2026-12-08",
+    "minutes": 8,
+    "word_count": 2000,
+    "hero_image": "images/articles/spring-porch-swing-decor-ideas/hero.jpg",
+    "status": "done"
+  },
+  "valentines-bedroom-decor-ideas": {
+    "new_slug": "valentines-bedroom-decor-ideas",
+    "title": "18 Valentine's Bedroom Decor Ideas That Glow Without Risking the Duvet",
+    "dek": "Candlelight, petals, string lights and layered pillows, set up so the romance never meets a fire alarm.",
+    "category": "Holidays",
+    "date": "2026-12-08",
+    "minutes": 5,
+    "word_count": 1287,
+    "hero_image": "images/articles/valentines-bedroom-decor-ideas/hero.jpg",
+    "status": "done"
+  },
+  "valentines-day-decor-ideas": {
+    "new_slug": "valentines-day-decor-ideas",
+    "title": "17 Valentine's Day Decor Ideas for a Home That Stays Grown Up",
+    "dek": "A few flowers, soft light and one handmade moment, instead of a house covered in plastic hearts.",
+    "category": "Holidays",
+    "date": "2026-12-08",
+    "minutes": 4,
+    "word_count": 1157,
+    "hero_image": "images/articles/valentines-day-decor-ideas/hero.jpg",
+    "status": "done"
+  },
+  "valentines-day-dessert-board-ideas": {
+    "new_slug": "valentines-day-dessert-board-ideas",
+    "title": "23 Valentine's Day Dessert Board Ideas Built in Blocks, Not Piles",
+    "dek": "How to lay out sweets, fruit and dips so the board looks full, tastes fresh and is easy to eat from.",
+    "category": "Holidays",
+    "date": "2026-12-08",
+    "minutes": 5,
+    "word_count": 1426,
+    "hero_image": "images/articles/valentines-day-dessert-board-ideas/hero.jpg",
+    "status": "done"
+  },
+  "valentines-day-dessert-ideas": {
+    "new_slug": "valentines-day-dessert-ideas",
+    "title": "22 Valentine's Day Dessert Ideas With the Tricks That Make Them Work",
+    "dek": "Cookies, cakes, dipped treats and spoon desserts, each with the timing or technique worth knowing first.",
+    "category": "Holidays",
+    "date": "2026-12-08",
+    "minutes": 5,
+    "word_count": 1280,
+    "hero_image": "images/articles/valentines-day-dessert-ideas/hero.jpg",
+    "status": "done"
+  },
+  "valentines-day-gift-basket-ideas": {
+    "new_slug": "valentines-day-gift-basket-ideas",
+    "title": "16 Valentine's Day Gift Basket Ideas That Look Packed With Thought",
+    "dek": "Themes, packing tricks and food safety notes for a basket that suits one particular person.",
+    "category": "Holidays",
+    "date": "2026-12-08",
+    "minutes": 4,
+    "word_count": 1043,
+    "hero_image": "images/articles/valentines-day-gift-basket-ideas/hero.jpg",
+    "status": "done"
+  },
+  "valentines-day-picnic-food-ideas": {
+    "new_slug": "valentines-day-picnic-food-ideas",
+    "title": "17 Valentine's Day Picnic Food Ideas That Survive the Trip",
+    "dek": "Savory bites, shareable boards and sweet things, with how to pack each so it arrives in one piece.",
+    "category": "Holidays",
+    "date": "2026-12-08",
+    "minutes": 4,
+    "word_count": 971,
+    "hero_image": "images/articles/valentines-day-picnic-food-ideas/hero.jpg",
+    "status": "done"
+  },
+  "valentines-day-picnic-ideas": {
+    "new_slug": "valentines-day-picnic-ideas",
+    "title": "25 Valentine's Day Picnic Ideas Planned for Wind, Dusk and Damp Grass",
+    "dek": "Blankets, low tables, tents and lights, with the practical checks that keep a date outdoors from falling apart.",
+    "category": "Holidays",
+    "date": "2026-12-08",
+    "minutes": 6,
+    "word_count": 1473,
+    "hero_image": "images/articles/valentines-day-picnic-ideas/hero.jpg",
+    "status": "done"
   }
 }

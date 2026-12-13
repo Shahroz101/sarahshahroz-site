@@ -3166,5 +3166,38 @@
     "word_count": 1473,
     "hero_image": "images/articles/valentines-day-picnic-ideas/hero.jpg",
     "status": "done"
+  },
+  "wall-molding-ideas": {
+    "new_slug": "wall-molding-ideas",
+    "title": "19 Wall Molding Ideas That Look Built In, Not Stuck On",
+    "dek": "Panels, wainscoting, arches and grids, with the measurements, paint choices and layout tricks that decide how custom it looks.",
+    "category": "Wall Decor",
+    "date": "2026-12-13",
+    "minutes": 5,
+    "word_count": 1741,
+    "hero_image": "images/articles/wall-molding-ideas/hero.jpg",
+    "status": "done"
+  },
+  "budget-friendly-room-divider-ideas": {
+    "new_slug": "budget-friendly-room-divider-ideas",
+    "title": "22 Budget Room Divider Ideas That Split a Space and Keep the Light",
+    "dek": "Curtains, shelves, screens and plant walls that separate a room for less, with the anchoring and hardware notes that keep them standing.",
+    "category": "Decorating",
+    "date": "2026-12-13",
+    "minutes": 6,
+    "word_count": 1930,
+    "hero_image": "images/articles/budget-friendly-room-divider-ideas/hero.jpg",
+    "status": "done"
+  },
+  "room-divider-ideas": {
+    "new_slug": "room-divider-ideas",
+    "title": "33 Room Divider Ideas That Make One Room Feel Like Two",
+    "dek": "Slats, screens, shelves, glass, curtains and bigger builds, each matched to what it actually blocks, plus the sizes and fixings that make it work.",
+    "category": "Decorating",
+    "date": "2026-12-13",
+    "minutes": 9,
+    "word_count": 2986,
+    "hero_image": "images/articles/room-divider-ideas/hero.jpg",
+    "status": "done"
   }
 }

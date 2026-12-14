@@ -3199,5 +3199,60 @@
     "word_count": 2986,
     "hero_image": "images/articles/room-divider-ideas/hero.jpg",
     "status": "done"
+  },
+  "diy-valentines-day-decor-ideas": {
+    "new_slug": "diy-valentines-day-decor-ideas",
+    "title": "35 DIY Valentine's Decor Ideas That Look Planned, Not Crafty",
+    "dek": "Garlands, photo walls, lanterns, wreaths and table pieces, plus the measurements, hooks and fire precautions that keep handmade decor neat.",
+    "category": "Holidays",
+    "date": "2026-12-14",
+    "minutes": 9,
+    "word_count": 1992,
+    "hero_image": "images/articles/diy-valentines-day-decor-ideas/hero.jpg",
+    "status": "done"
+  },
+  "valentines-candy-jar-gift-ideas": {
+    "new_slug": "valentines-candy-jar-gift-ideas",
+    "title": "17 Valentine's Candy Jar Gift Ideas You Can Fill in 10 Minutes",
+    "dek": "Layered jars, tagged jars and a few dessert jars, with the sizes, sealing and shelf-life notes that keep them looking bought, not dumped.",
+    "category": "Holidays",
+    "date": "2026-12-14",
+    "minutes": 6,
+    "word_count": 1169,
+    "hero_image": "images/articles/valentines-candy-jar-gift-ideas/hero.jpg",
+    "status": "done"
+  },
+  "valentines-flower-gift-box-ideas": {
+    "new_slug": "valentines-flower-gift-box-ideas",
+    "title": "19 Valentine's Flower Gift Boxes That Last Longer Than a Bouquet",
+    "dek": "Heart, drawer, hat-box and full gift-set ideas, with the notes on fresh versus preserved flowers, melting sweets and ordering early.",
+    "category": "Holidays",
+    "date": "2026-12-14",
+    "minutes": 6,
+    "word_count": 1309,
+    "hero_image": "images/articles/valentines-flower-gift-box-ideas/hero.jpg",
+    "status": "done"
+  },
+  "valentines-gift-basket-ideas-for-her": {
+    "new_slug": "valentines-gift-basket-ideas-for-her",
+    "title": "15 Valentine's Gift Basket Ideas for Her, Built Around One Theme",
+    "dek": "Spa, breakfast, cozy night and sweet-treat baskets, with the packing, sizing and safety notes that make each one feel chosen.",
+    "category": "Holidays",
+    "date": "2026-12-14",
+    "minutes": 5,
+    "word_count": 1042,
+    "hero_image": "images/articles/valentines-gift-basket-ideas-for-her/hero.jpg",
+    "status": "done"
+  },
+  "valentines-gift-basket-ideas-for-him": {
+    "new_slug": "valentines-gift-basket-ideas-for-him",
+    "title": "15 Valentine's Gift Basket Ideas for Him, Built Around His Habits",
+    "dek": "Grooming, coffee, travel and date-night baskets built around what he already does, with the sizing, scent and packing notes that keep them out of the drawer.",
+    "category": "Holidays",
+    "date": "2026-12-14",
+    "minutes": 5,
+    "word_count": 994,
+    "hero_image": "images/articles/valentines-gift-basket-ideas-for-him/hero.jpg",
+    "status": "done"
   }
 }

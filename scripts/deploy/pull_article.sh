@@ -1,7 +1,7 @@
 #!/bin/sh
 # Usage: pull_article.sh <slug>
 # Runs on the Hostinger server. Pulls one article's files (page, images,
-# archive index, homepage) from the public GitHub repo into public_html.
+# homepage, listing pages, search index, card photos) from the public GitHub repo into public_html.
 set -u
 SLUG="$1"
 REPO="Shahroz101/sarahshahroz-site"
@@ -13,7 +13,7 @@ cd "$ROOT" || exit 1
 curl -s "https://api.github.com/repos/$REPO/git/trees/main?recursive=1" \
   | grep -o '"path": *"[^"]*"' \
   | sed 's/"path": *"//;s/"$//' \
-  | grep -E "^(${SLUG}\.html|index\.html|articles/index\.html|css/style\.css|js/script\.js|images/articles/${SLUG}/.*\.(jpg|jpeg|png|webp))$" \
+  | grep -E "^(${SLUG}\.html|index\.html|articles/index\.html|(living-room|bedroom|kitchen|bathroom|dining-room|entryway|home-office|kids-dorm-rooms|outdoor-garden|wall-decor|seasonal-holidays|entertaining|decorating)\.html|search-index\.json|css/theme\.css|js/theme\.js|images/thumbs/(${SLUG}|[^/]*-lg)\.jpg|images/articles/${SLUG}/.*\.(jpg|jpeg|png|webp))$" \
   > "$LIST"
 
 ok=0; fail=0

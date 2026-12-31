@@ -4,6 +4,9 @@ usage: build_v2.py <slug> <content_module> <parsed_json> <name_map_json>
 content module defines: TITLE, DEK, HERO_IDEA, HERO_ALT, MINUTES, INTRO, RULES_HEADING,
 RULES, GROUPS, MISTAKES_HEADING, MISTAKES, CLOSING and optionally RECIPES, PHOTO_OF,
 PRODUCTS_OF, CATEGORY, DATE.
+
+The page design comes from scripts/theme/theme.py. After building articles, run
+scripts/theme/build_site.py to refresh the homepage, listings, search and card photos.
 """
 import json, html, os, sys, importlib
 
@@ -75,54 +78,7 @@ rules_html = "<ul>\n" + "\n".join(f"  <li><strong>{esc(r)}</strong> {esc(x)}</li
 mistakes_html = "<ul>\n" + "\n".join(f"  <li><strong>{esc(m)}</strong> {esc(f)}</li>" for m, f in C.MISTAKES) + "\n</ul>"
 hero_pin = ideas_by_num[C.HERO_IDEA]["pin"]
 
-page = f'''<!DOCTYPE html>
-<html lang="en">
-<head>
-  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-KGNP77F4"></script>
-  <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){{dataLayer.push(arguments);}}
-    gtag('js', new Date());
-  </script>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>{esc(C.TITLE)} | Sarah Shahroz</title>
-  <link rel="stylesheet" href="css/style.css?v=3">
-</head>
-<body>
-
-  <header class="site-header">
-    <div class="container header-inner">
-      <a href="index.html" class="logo">Sarah&nbsp;Shahroz</a>
-
-      <nav class="main-nav" id="main-nav">
-        <a href="index.html#latest">Latest</a>
-        <a href="articles/index.html">All Articles</a>
-        <a href="index.html#categories">Categories</a>
-        <a href="index.html#about">About</a>
-        <a href="index.html#newsletter">Newsletter</a>
-      </nav>
-
-      <button class="nav-toggle" id="nav-toggle" aria-label="Toggle menu">
-        <span></span><span></span><span></span>
-      </button>
-    </div>
-  </header>
-
-  <main>
-    <section class="post-hero">
-      <div class="container">
-        <p class="breadcrumb"><a href="articles/index.html">Articles</a> / {esc(CATEGORY)}</p>
-        <h1>{esc(C.TITLE)}</h1>
-        <p class="post-dek">{C.DEK}</p>
-        <p class="post-meta">{DATE} &middot; {C.MINUTES} min read</p>
-      </div>
-    </section>
-
-    <section class="article-section">
-      <div class="container article-content">
-
-{chr(10).join(para(p) + chr(10) for p in C.INTRO)}
+body = f'''{chr(10).join(para(p) + chr(10) for p in C.INTRO)}
 <figure>
       <img src="images/articles/{SLUG}/hero.jpg" alt="{esc(C.HERO_ALT)}" loading="lazy">
       <figcaption class="photo-credit"><a href="https://www.pinterest.com/pin/{hero_pin}/" target="_blank" rel="nofollow noopener">Photo via Pinterest &mdash; {esc(C.HERO_ALT)}</a></figcaption>
@@ -140,38 +96,13 @@ page = f'''<!DOCTYPE html>
 
 <h2>Where to Start</h2>
 
-{chr(10).join(para(p) + chr(10) for p in C.CLOSING)}
-        <p class="post-back"><a href="articles/index.html">&larr; Back to all articles</a></p>
-      </div>
-    </section>
+{chr(10).join(para(p) + chr(10) for p in C.CLOSING)}'''
 
-    <section class="newsletter" id="newsletter">
-      <div class="container newsletter-inner">
-        <h2>Get new posts in your inbox</h2>
-        <p>One email a week. No spam, no sponsored clutter &mdash; just the latest stories.</p>
-        <form class="newsletter-form">
-          <input type="email" placeholder="Your email address" aria-label="Email address" required>
-          <button type="submit" class="btn btn-primary">Subscribe</button>
-        </form>
-      </div>
-    </section>
-  </main>
+sys.path.insert(0, os.path.join(ROOT, "scripts", "theme"))
+import theme
 
-  <footer class="site-footer">
-    <div class="container footer-inner">
-      <p>&copy; 2026 Sarah Shahroz. All rights reserved.</p>
-      <div class="footer-links">
-        <a href="#">Instagram</a>
-        <a href="#">Pinterest</a>
-        <a href="#">Contact</a>
-      </div>
-    </div>
-  </footer>
-
-  <script src="js/script.js"></script>
-</body>
-</html>
-'''
+meta = {"title": esc(C.TITLE), "dek": C.DEK, "category": CATEGORY, "date": DATE, "minutes": C.MINUTES}
+page = theme.article_html(SLUG, meta, body)
 
 out = os.path.join(ROOT, f"{SLUG}.html")
 open(out, "w", encoding="utf-8").write(page)

@@ -74,29 +74,41 @@ for group_title, ideas in C.GROUPS:
 
 {grid}''')
 
-rules_html = "<ul>\n" + "\n".join(f"  <li><strong>{esc(r)}</strong> {esc(x)}</li>" for r, x in C.RULES) + "\n</ul>"
-mistakes_html = "<ul>\n" + "\n".join(f"  <li><strong>{esc(m)}</strong> {esc(f)}</li>" for m, f in C.MISTAKES) + "\n</ul>"
+def blocks_html(blocks):
+    out=[]
+    for b in blocks:
+        if isinstance(b,str): out.append(para(b))
+        else:
+            kind,items=b
+            li="\n".join((f"  <li><strong>{esc(x[0])}</strong> {esc(x[1])}</li>" if isinstance(x,tuple) else f"  <li>{esc(x)}</li>") for x in items)
+            out.append(f"<{kind}>\n{li}\n</{kind}>")
+    return "\n\n".join(out)
+def sections_html(secs):
+    out=[]
+    for h,blocks in secs:
+        out.append((f"<h2>{esc(h)}</h2>\n\n" if h else "")+blocks_html(blocks))
+    return "\n\n".join(out)
+TOP=getattr(C,"TOP",None); END=getattr(C,"END",None)
+if TOP is None:
+    rules_html = "<ul>\n" + "\n".join(f"  <li><strong>{esc(r)}</strong> {esc(x)}</li>" for r, x in C.RULES) + "\n</ul>"
+    mistakes_html = "<ul>\n" + "\n".join(f"  <li><strong>{esc(m)}</strong> {esc(f)}</li>" for m, f in C.MISTAKES) + "\n</ul>"
 hero_pin = ideas_by_num[C.HERO_IDEA]["pin"]
 
+if TOP is None:
+    top_block = f"<h2>{esc(C.RULES_HEADING)}</h2>\n\n{rules_html}\n\n"
+    end_block = f"<h2>{esc(C.MISTAKES_HEADING)}</h2>\n\n{mistakes_html}\n\n<h2>Where to Start</h2>\n\n" + chr(10).join(para(p) + chr(10) for p in C.CLOSING)
+else:
+    top_block = (sections_html(TOP) + "\n\n") if TOP else ""
+    end_block = sections_html(END or [])
 body = f'''{chr(10).join(para(p) + chr(10) for p in C.INTRO)}
 <figure>
       <img src="images/articles/{SLUG}/hero.jpg" alt="{esc(C.HERO_ALT)}" loading="lazy">
       <figcaption class="photo-credit"><a href="https://www.pinterest.com/pin/{hero_pin}/" target="_blank" rel="nofollow noopener">Photo via Pinterest &mdash; {esc(C.HERO_ALT)}</a></figcaption>
     </figure>
 
-<h2>{esc(C.RULES_HEADING)}</h2>
+{top_block}{chr(10).join(sections)}
 
-{rules_html}
-
-{chr(10).join(sections)}
-
-<h2>{esc(C.MISTAKES_HEADING)}</h2>
-
-{mistakes_html}
-
-<h2>Where to Start</h2>
-
-{chr(10).join(para(p) + chr(10) for p in C.CLOSING)}'''
+{end_block}'''
 
 sys.path.insert(0, os.path.join(ROOT, "scripts", "theme"))
 import theme

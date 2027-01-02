@@ -21,7 +21,7 @@ for p in sys.argv[1:]:
             if n and new!=src: open(p+'_content.py','w').write(new); done=True; print(p,'adjusted idea',j+1); break
         if not done: print('could not fix',p,k+1); break
     C=load(p); ideas=[i for _,g in C['GROUPS'] for i in g]
-    txt=' '.join([C['TITLE'],C['DEK']]+C['INTRO']+C['CLOSING']+[a+' '+b for a,b in C['RULES']+C['MISTAKES']]+[i[1]+' '+' '.join(i[2]) for i in ideas])
+    txt=' '.join([C['TITLE'],C['DEK']]+C['INTRO']+C.get('CLOSING',[])+[a+' '+b for a,b in (C.get('RULES',[])+C.get('MISTAKES',[]))]+[i[1]+' '+' '.join(i[2]) for i in ideas])
     m=max(3,round(len(txt.split())/210))
     s=open(p+'_content.py').read(); open(p+'_content.py','w').write(re.sub(r'MINUTES = \d+',f'MINUTES = {m}',s))
     norm=lambda t:re.findall(r"[a-z0-9]+",t.lower())
